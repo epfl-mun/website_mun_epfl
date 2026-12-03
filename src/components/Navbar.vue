@@ -4,7 +4,7 @@
   <!-- Desktop Navbar -->
   <nav :class="['navbar fixed left-0 right-0 h-20 z-50 flex justify-center items-center hidden lg:flex transition-transform duration-300', { 'top-0 z-50': isOverlay, '-translate-y-full': !isVisible }]" ref="navbar">
     <div class="container flex items-center max-w-7xl gap-10 px-6">
-      <a href="#top" class="text-black" aria-label="MUN EPFL - Accueil">
+      <a href="/" class="text-black" aria-label="MUN EPFL - Accueil">
         <img src="/svg/logos/EPFLMUN.svg" alt="MUN EPFL" class="h-14" />
       </a>
       <div class="flex-1 flex justify-end items-center gap-8">
@@ -174,49 +174,49 @@ export default {
       isDark: false,
       navItems: [
         {
-          path: '#top',
+          path: '/',
           icon: HomeIcon,
           translationKey: 'navbar.items.home'
         },
         {
-          path: '#society',
+          path: '/society',
           icon: BriefcaseIcon,
           translationKey: 'navbar.items.society'
         },
         {
-          path: '#conference',
+          path: '/conference',
           icon: AcademicCapIcon,
           translationKey: 'navbar.items.conference'
         },
         {
-          path: '#events',
+          path: '/events',
           icon: CalendarIcon,
           translationKey: 'navbar.items.events'
         },
         {
-          path: '#team',
+          path: '/team',
           icon: UsersIcon,
           translationKey: 'navbar.items.team'
         },
         {
-          path : "#partners-main",
+          path : "/partners",
           icon : LinkIcon,
           translationKey : "navbar.items.partners"
         },
         {
-          path: '#contact',
+          path: '/contact',
           icon: EnvelopeIcon,
           translationKey: 'navbar.items.contact'
         }
       ],
       conferenceNavItems: [
         {
-          path: '#conference',
+          path: '/conference/2024',
           icon: AcademicCapIcon,
           translationKey: 'navbar.items.conference2024'
         },
         {
-          path: '#conference',
+          path: '/conference/2025',
           icon: AcademicCapIcon,
           translationKey: 'navbar.items.conference2025'
         }

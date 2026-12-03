@@ -5,8 +5,8 @@
         <h1 class="hero-title">{{ $t('home.hero.title') }}<br><em>{{ $t('home.hero.titleAccent') }}</em></h1>
         <p class="hero-lead">{{ $t('home.hero.lead') }}</p>
         <div class="flex flex-wrap gap-3 mt-8">
-          <RedButton to="#conference" class="hero-button">{{ $t('home.hero.conference') }}</RedButton>
-          <a href="#society" class="hero-link">{{ $t('home.hero.discover') }} <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+          <RedButton to="/conference" class="hero-button">{{ $t('home.hero.conference') }}</RedButton>
+          <router-link to="/society" class="hero-link">{{ $t('home.hero.discover') }} <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></router-link>
         </div>
       </div>
       <div class="hero-art"><GlobeArt /></div>
@@ -25,10 +25,10 @@
         </p>
 
         <div class="flex flex-wrap justify-center gap-4 mt-8 mb-2 reveal reveal-delay-4">
-            <RedButton to="#society" class="text-lg hover:scale-105">
+            <RedButton to="/society" class="text-lg hover:scale-105">
             {{ $t("home.buttons.association") }}
           </RedButton>
-          <RedButton to="#conference">
+          <RedButton to="/conference">
             {{ $t("home.buttons.conference") }}
           </RedButton>
         </div>
@@ -44,7 +44,7 @@
             {{ $t("home.events.title") }}
             </h2>
           </div>
-          <RedButton to="#events" class="hidden sm:inline-flex">{{ $t("home.events.button") }} <span class="ml-2">↗</span></RedButton>
+          <RedButton to="/events" class="hidden sm:inline-flex">{{ $t("home.events.button") }} <span class="ml-2">↗</span></RedButton>
           </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal reveal-delay-2">
                 <HomeEventCard v-for="event in sortedEvents" 
@@ -57,21 +57,13 @@
                     :imageUrl="event.image" />
             </div>
             <div class="flex justify-center pt-2">
-                <RedButton to="#events" class="sm:hidden">
+                <RedButton to="/events" class="sm:hidden">
                     {{ $t("home.events.button") }}
                 </RedButton> 
             </div>
         </div>
     </section>
 
-    <main class="home-sections">
-      <section id="society" class="home-anchor-section"><Society /></section>
-      <section id="conference" class="home-anchor-section"><Conference /></section>
-      <section id="events" class="home-anchor-section"><Events /></section>
-      <section id="team" class="home-anchor-section"><Team /></section>
-      <section id="partners-main" class="home-anchor-section"><Partners /></section>
-      <section id="contact" class="home-anchor-section"><Contact /></section>
-    </main>
 </template>
   
 <script>
@@ -79,12 +71,6 @@ import DiplomacyJourney from '@/components/DiplomacyJourney.vue';
 import GlobeArt from '@/components/GlobeArt.vue';
 import RedButton from '@/components/RedButton.vue';
 import HomeEventCard from '@/components/HomeEventCard.vue';
-import Society from '@/pages/Society.vue';
-import Events from '@/pages/Events.vue';
-import Team from '@/pages/Team.vue';
-import Partners from '@/pages/Partners.vue';
-import Contact from '@/pages/Contact.vue';
-import Conference from '@/pages/conference/Conference.vue';
 import eventsData from '@/assets/events.json';
 import { seo } from '@/composables/seo'
 
@@ -95,12 +81,6 @@ export default {
         GlobeArt,
         RedButton,
         HomeEventCard,
-        Society,
-        Events,
-        Team,
-        Partners,
-        Contact,
-        Conference
     },
     setup() {
         seo('home')
