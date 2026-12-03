@@ -58,12 +58,12 @@
                 "fr": "Vice-Président",
                 "en": "Vice-President"
             },
-            "name" : "Mateo La Macchia",
+            "name" : "Simo Ibouh",
             "description" : {
                 "fr": "Matéo est un étudiant de l'EPFL, actuellement en train de suivre un diplôme de Bachelor en Systèmes de Communication. Son passé en organisation de differents évènements et ses connaissances dans la vie associative sur le campus font de lui la personne parfaite pour gérer une équipe d'esprits forts et dévoués.",
                 "en": "Matéo is an EPFL student, currently pursuing his Bachelor's degree in Communication Systems. His past in the organisation of different events and his knowledge of the associative life on campus make him the perfect person to manage a team of strong and dedicated minds."
             },
-            "image" : "/pictures/team/Mateo_new.jpg",
+            "image" : "/pictures/team/Simo_vice_president.jpg",
             "linkedin" : "",
             "mail" : "mateo.lamacchia@mun-epfl.ch"
         },
@@ -88,12 +88,12 @@
                 "fr": "Trésorière",
                 "en": "Treasurer"
             },
-            "name" : "Chaimaa Ouchicha",
+            "name" : "Mathis",
             "description" : {
                 "fr":"Chaimaa est étudiante à l’EPFL et poursuit actuellement un Master en génie civil. En tant que trésorière, elle veille à la bonne gestion des finances et au bon fonctionnement de l’association. Sa rigueur et son sens de l’organisation font d’elle un pilier de l’équipe, contribuant activement au développement des activités du MUN et à la réussite de ses projets.",
                 "en":"Chaimaa is an EPFL student, currently pursuing her Master’s Degree in Civil Engineering. As treasurer, she ensures the association’s financial stability and smooth operation. Her rigor and organizational skills make her a key asset to the team, supporting MUN’s activities and contributing to the success of its projects."
             },
-            "image" : "/pictures/team/Chaimaa.jpg",
+            "image" : "/pictures/team/Mathis_treasurer.jpg",
             "linkedin" : "https://www.linkedin.com/in/chaimaa-ouchicha-83aa21334/",
             "mail" : "chaima.ouchicha@mun-epfl.ch"
         }
