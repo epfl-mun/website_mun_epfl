@@ -43,12 +43,12 @@
                 "fr": "Président",
                 "en": "President"
             },
-            "name" : "Omar Ilyassa",
+            "name" : "Dany",
             "description" : {
                 "fr": "Omar est un étudiant EPFL, actuellement en train de suivre un diplôme de Master en Génie Mécanique. Après plusieurs années au MUN, il a décidé de prendre le poste de président. Son expérience dans le développement de projets entrepreneuriaux et ses compétences en communication font de lui un actif clé dans la diffusion de l'association.",
                 "en": "Omar is an EPFL student, currently pursuing his Master's Degree in Mechanical Engineering. After multiple year at the MUN, he decided to take the presidency. His experience in developing entrepreneurial projects and his strong communication skills make him the perfect person to ensure that the association's message is heard by as many people as possible."
             },
-            "image" : "/pictures/team/Omar_new.jpg",
+            "image" : "/pictures/team/Dany_president.jpg",
             "linkedin" : "https://www.linkedin.com/in/omar-ilyassa-a85147246/",
             "mail" : "omar.ilyassa@mun-epfl.ch"
         },
