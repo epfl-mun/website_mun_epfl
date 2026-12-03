@@ -68,21 +68,6 @@
             "mail" : "mateo.lamacchia@mun-epfl.ch"
         },
         {
-            "id" : 9,
-            "poste" : {
-                "fr": "Secrétaire Général",
-                "en": "Secretary-General"
-            },
-            "name" : "Rayane Zouagui",
-            "description" : {
-                "fr": "Rayane est étudiant à l’EPFL et poursuit actuellement un Master en génie mécanique. Après une expérience réussie au sein du pôle Sponsoring, il a su allier son esprit de gestion à de solides compétences en leadership pour assumer le rôle de Secrétaire général. Sa vision stratégique et son exigence d’excellence font de lui une force motrice essentielle dans le développement et le rayonnement de l’association au sein de la communauté EPFL.",
-                "en": "Rayane is an EPFL student currently pursuing his Master’s Degree in Mechanical Engineering. After a successful experience in the Sponsorship Department, he combined his management mindset with strong leadership skills to take on the role of Secretary-General. His strategic vision and commitment to excellence make him a key driving force behind the association’s growth and impact within the EPFL community."
-            },
-            "image" : "/pictures/team/Rayan_new.jpg",
-            "linkedin" : "https://www.linkedin.com/in/rayane-zouagui-12963538b/?originalSubdomain=ch",
-            "mail" : "rayane.zouagui@mun-epfl.ch"
-        },
-        {
             "id" : 10,
             "poste" : {
                 "fr": "Trésorière",
