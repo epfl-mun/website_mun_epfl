@@ -81,26 +81,26 @@
   },
   "conference": {
     "title": "EPFL Model United Nations Conference",
-    "description1": "EPFL Model United Nations Conference is a three-day international relations simulation.",
-    "description2": "Join us for an unforgettable experience of diplomacy and debate.",
+    "description1": "EPFLMUN 2027 is a three-day Model United Nations conference in Lausanne, Switzerland, from March 19 to 21, 2027.",
+    "description2": "Global Challenges: Balancing Sovereignty and International Cooperation.",
     "epflmunIs": "EPFLMUN is",
     "participate2025": "Participate in EPFLMUN 2027",
-    "registerNow": "Applications not yet opened",
+    "registerNow": "Apply on MyMUN",
     "elements" : [
       {
-        "title": "150+ international participants"
+        "title": "CHF 84 delegate fee"
       },
       {
-        "title": "6 commissions in French and English"
+        "title": "100 delegates expected"
       },
       {
-        "title": "Honor guests"
+        "title": "High school and university students"
       },
       {
-        "title": "Post-conference opportunities"
+        "title": "Five committees in English"
       },
       {
-        "title": "3 incredible days, in March or April 2027"
+        "title": "March 19–21, 2027 in Lausanne"
       }
     ],
     "partners" : "Our Partners",

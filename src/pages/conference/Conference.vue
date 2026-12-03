@@ -22,8 +22,7 @@
   <section id="participate" class="conference-registration content-shell">
     <div class="py-6 flex flex-col items-center justify-normal">
       <h2 class="text-6xl font-bold mb-5 text-center">{{ $t('conference.participate2025') }}</h2>
-      <!-- <a href="https://mymun.com/conferences/EPFLMUN-2025/" target="_blank" rel="noopener noreferrer" class="bg-red-primary text-white font-bold px-8 py-4 rounded-full mt-4 duration-300 hover:scale-105 hover:bg-red-700 text-2xl">{{ $t('conference.registerNow') }}</a> -->
-      <span class="registration-status">{{ $t('conference.registerNow') }}</span>
+      <a href="https://mymun.com/conferences/epflmun-2027" target="_blank" rel="noopener noreferrer" class="bg-red-primary text-white font-bold px-8 py-4 rounded-full mt-4 duration-300 hover:scale-105 hover:bg-red-700 text-2xl">{{ $t('conference.registerNow') }}</a>
     </div>
   </section>
 
