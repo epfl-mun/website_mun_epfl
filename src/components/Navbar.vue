@@ -13,8 +13,8 @@
           :key="item.path"
           :href="item.path" 
           class="text-black relative py-2 hover:text-black"
-          @mouseenter="item.path === '#conference' ? isConferenceHovered = true : null"
-          @mouseleave="item.path === '#conference' ? isConferenceHovered = false : null"
+          @mouseenter="item.path === '/conference' ? isConferenceHovered = true : null"
+          @mouseleave="item.path === '/conference' ? isConferenceHovered = false : null"
         >
           {{ $t(item.translationKey) }}
           
@@ -27,7 +27,7 @@
             leave-from-class="opacity-100 translate-y-0"
             leave-to-class="opacity-0 translate-y-1"
           >
-            <div v-if="isConferenceHovered && item.path === '#conference'" class="relative z-50">
+            <div v-if="isConferenceHovered && item.path === '/conference'" class="relative z-50">
               <!-- Invisible bridge to prevent hover gap -->
               <div class="absolute h-2 w-full -bottom-2"></div>
               
