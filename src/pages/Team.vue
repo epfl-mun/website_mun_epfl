@@ -1,6 +1,6 @@
 <template>
   <header class="section-heading content-shell"><span class="section-index">04 / MUN EPFL</span><h1>{{ $t('team.title') }}</h1><p>{{ $t('team.description') }}</p></header>
-  <figure class="team-panorama content-shell"><img src="/pictures/committee_groups/full_committee_2026.jpg" alt="Full Committee" loading="lazy"/></figure>
+  <figure class="team-panorama content-shell"><img src="/pictures/committee_groups/full_committee_2026.jpg" alt="MUN EPFL 2027 committee" loading="lazy"/></figure>
 
   <div class="space-y-16 mb-8">
     <CommitteeSection
